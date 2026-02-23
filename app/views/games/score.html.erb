@@ -1,0 +1,19 @@
+<div class="card-panel">
+  <h1>Result</h1>
+
+  <div class="result-box">
+    <p><%= @message %></p>
+  </div>
+
+  <p>
+    <strong>Points this round:</strong>
+    <%= @points %>
+  </p>
+
+  <p>
+    <strong>Total score:</strong>
+    <%= @total_score %>
+  </p>
+
+  <%= link_to "Play again", new_path, class: "btn btn-outline-primary mt-3" %>
+</div>
